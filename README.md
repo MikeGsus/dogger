@@ -1,6 +1,6 @@
 # dogger
 
-Base project for a code challenge: a web app to connect dog owners with dog walkers, built with React and Django REST Framework. The interface is in Spanish.
+Code challenge I designed for hiring full stack candidates: a starter web app connecting dog owners with dog walkers, built with React and Django REST Framework. The interface is in Spanish.
 
 ![Dogger logo](client/src/assets/img/png/logo/dogger_logo.png)
 
@@ -32,3 +32,10 @@ The server does not start as is, by design. See the notes below.
 
 ## Notes
 This repository is a starting point for a code challenge, not a finished product. Some parts of the server were removed on purpose, so it fails to start until they are implemented.
+
+## What candidates are asked to do
+Reach as features as posible to create the MVP (expected) or more.
+- Add roles and build their interfaces
+- Add logic to connect dogs and walkers
+- Add rules to avoid bad relations
+- Manage users, as general view
